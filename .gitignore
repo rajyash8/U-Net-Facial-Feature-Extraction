@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Datasets
+dataset/
+CelebAMask-HQ/
+*.zip
+
+# Private images
+own_images/
+personal_images/
+
+# Model weights
+*.keras
+*.h5
+
+# Environment
+.env
+.DS_Store
+
